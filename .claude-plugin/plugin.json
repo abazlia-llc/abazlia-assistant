@@ -1,0 +1,18 @@
+{
+  "name": "abazlia",
+  "displayName": "Abazlia",
+  "version": "1.1.0",
+  "description": "Run your company on Abazlia from a conversation: its profile, website, articles, products, sales, taxes, automations and answers to customers. You choose what the assistant may do and for how long, and what waits for your approval.",
+  "author": {
+    "name": "Abazlia LLC",
+    "url": "https://abazlia.com"
+  },
+  "homepage": "https://abazlia.com/assistants",
+  "documentationUrl": "https://abazlia.com/assistants",
+  "supportUrl": "https://abazlia.com/contact",
+  "privacyPolicyUrl": "https://abazlia.com/privacy",
+  "termsOfServiceUrl": "https://abazlia.com/terms",
+  "icon": "./assets/logo.png",
+  "license": "MIT",
+  "keywords": ["business", "website", "odoo", "taxes", "automation"]
+}

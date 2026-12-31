@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "abazlia": {
+      "type": "http",
+      "url": "https://abazlia.com/api/mcp/workspace"
+    }
+  }
+}
