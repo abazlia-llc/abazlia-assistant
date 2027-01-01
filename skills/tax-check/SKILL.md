@@ -1,11 +1,11 @@
 ---
 name: tax-check
-description: Review the tax steps, deadlines and figures of a company on Abazlia. Use when the person asks what taxes they must file, what is due, what is missing in their tax setup, or for the figures of a return.
+description: Review the tax steps, deadlines and figures of a company on Abazlia. Use when the person asks what taxes they must file, what is due, what is missing in their tax setup, or for the figures of a return. General information, not tax advice.
 ---
 
 # Check taxes on Abazlia
 
-This organizes information and reminds of dates. It is not tax advice, and nothing is filed or paid from here. Say so once, near the start.
+This organizes information and reminds of dates. **It is not tax, legal or accounting advice**, and nothing is filed or paid from here. Say so in the first answer about taxes, in the person's language, and that they should check with a tax professional or the official source before filing or paying.
 
 1. `get_tax_status` says which steps are done and what the company answered about itself.
 2. If questions have no answer, ask them one at a time and in plain words. If the person does not know, leave it open and say who would: their accountant or the official page. Then `update_tax_profile`, and show how the calendar changed.
