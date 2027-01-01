@@ -9,12 +9,18 @@ description: Write and publish articles, news, events, courses, products and soc
 
 1. `list_content` shows what there is, so that nothing is repeated.
 2. `get_quality_rules` says what the company expects. Ask who it is for and what they should do after reading it. For an event: the date, the place or the link, and the price.
-3. Write it and save it with `save_content_draft`. Nobody sees a draft. Blank lines separate paragraphs. An article or a news item that is more than a few paragraphs reads better with marks: `## ` for a heading, `- ` for a list, `1. ` for steps in order, `**bold**` for what matters, and `[words](https://...)` for a link. To change one, start from `get_content`: if it says lost_if_text_changes, tell the person what would be lost before changing the text.
+3. Write it and save it with `save_content_draft`. Nobody sees a draft. Blank lines separate paragraphs. An article or a news item that is more than a few paragraphs reads better with marks: `## ` for a heading, `- ` for a list, `1. ` for steps in order, `**bold**` for what matters, and `[words](https://...)` for a link.
 4. Add a picture: from the conversation, also one made there, when there is a tool for it, or with the page of `request_upload`, with the kind and the content_id. It goes to its place by itself.
 5. `check_quality`, and correct what it says.
 6. Show the person the text and ask. After a yes, `publish_content`.
 
-Changing something that is already published is public at once, so agree on the new text first. `list_changes` and `undo_change` go back.
+### Changing what is already written
+
+Read it with `get_content`, and change only the part that has to change with `patch_content`: replace or remove some words, add a paragraph or an item next to another, add at the start or the end, or replace, extend or remove what is under a heading. Copy the words to look for exactly from what you read. Several changes go in one call, and the rest of the text stays as it is. If it answers with lost, tell the person what was lost and offer `undo_change`.
+
+Send the whole text again with `save_content_draft` only when most of it is new. If `get_content` says lost_if_text_changes, tell the person what would be lost first.
+
+Changing something that is already published is public at once, so agree on the new words first. `list_changes` and `undo_change` go back.
 
 ## Products
 

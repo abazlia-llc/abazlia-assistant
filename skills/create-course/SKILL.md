@@ -20,6 +20,6 @@ description: Plan, write, review and publish a course with its lessons, quizzes 
 
 ## Changing a lesson
 
-Read it first with `get_lesson`. Send all its activities in order: the ones to keep only with their activity_id. What learners already answered cannot be changed.
+Read it first with `get_lesson`. To change some words of it, or add to them, use `patch_content` with the kind lesson, or the kind activity for the text of one activity: the rest stays, and nothing else is sent. To add, remove, move or make activities again, use `save_lesson`: send all the activities in order: the ones to keep only with their activity_id. What learners already answered cannot be changed.
 
 Do not invent studies, figures, certificates or people. When something is missing, ask the person.
