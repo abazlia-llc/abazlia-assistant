@@ -32,4 +32,10 @@ Changing something that is already published is public at once, so agree on the 
 2. Write a version for each network: short for X, with a picture for Instagram.
 3. `publish_social_post` asks for it. Unless the answer says that it is done, it is not published yet: the person approves it in Abazlia, where they see it with its picture. `list_approvals` says how it ended.
 
+## Sharing what is published
+
+What is published has its own address: `publish_content`, `get_content`, `list_content`, `get_product` and `list_products` give it as public_url, and public_url_in has it in other languages. Use it exactly as it is, in the language of who reads it. If there is none, no_public_url says why: tell the person, and do not send the home page as if it were the article.
+
+`list_public_pages` says what the website has now, and `read_public_page` what one page says to its visitors. Neither needs the web.
+
 Only claims the person can support. No invented discounts, reviews or numbers.

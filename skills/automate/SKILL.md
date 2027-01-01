@@ -19,7 +19,7 @@ Changing an automation that is on turns it off until the person approves it agai
 
 ## One message now
 
-`send_message` writes to a person, a group or a WhatsApp Channel. For the last two, `list_chats` has their names. If the Channel is not there, ask for its link. It also has the groups and channels of the Telegram bot; if one is missing, tell the person what the answer says to do. `read_telegram_chat` has what was said lately in one of them. It can carry one picture: one from `list_media`, or a product's. Do not ask for the company's own number: it is not needed.
+`send_message` writes to a person, a group or a WhatsApp Channel. For the last two, `list_chats` has their names. If the Channel is not there, ask for its link. It also has the groups and channels of the Telegram bot; if one is missing, tell the person what the answer says to do. `read_telegram_chat` has what was said lately in one of them. It can carry one picture: one from `list_media`, or a product's. Do not ask for the company's own number: it is not needed. For news, an article or a product, put its public_url in the message: `list_content` and `list_products` have it.
 
 ## Customers' messages
 
