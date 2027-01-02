@@ -1,6 +1,6 @@
 ---
 name: publish-content
-description: Write and publish articles, news, events, courses, products and social network posts for a company on Abazlia. Use when the person wants to announce something, write for their blog, add a product, or post on social networks.
+description: Write and publish articles, news, events, courses, products, games, programs and social network posts for a company on Abazlia. Use when the person wants to announce something, write for their blog, add a product, put a game or an app in their portfolio, or post on social networks.
 ---
 
 # Publish content on Abazlia
@@ -21,6 +21,18 @@ Read it with `get_content`, and change only the part that has to change with `pa
 Send the whole text again with `save_content_draft` only when most of it is new. If `get_content` says lost_if_text_changes, tell the person what would be lost first.
 
 Changing something that is already published is public at once, so agree on the new words first. `list_changes` and `undo_change` go back.
+
+## Games, programs and websites of the portfolio
+
+1. `save_content_draft` with kind work: the title, a line under it in label, the summary, the text and the features.
+2. `save_work_details`: its type (game, website or software), its stage, genres, requirements and release date.
+3. Its files. If they are on the person's computer, give the page of `request_work_files`: they send everything there, and each file goes to its place. An installer becomes a download with its own address, a ZIP of the browser version is played on the page, and pictures and videos show it. What is on another site, such as a store or a file larger than 90 MB, goes as a link in downloads, and a browser version of another site in play_url.
+4. A game can have both: the browser version to try it and the downloads for the whole game. Then play_is_demo makes the button say so.
+5. How the page looks: on_top, color and downloads_first. Ask what should be seen first.
+6. `get_work` says what it has now, with each download_url. Give the person preview_url to look at the draft, signed in on the site.
+7. `check_quality`, and after a yes, `publish_content`.
+
+A browser version sent through that page runs apart from the site and does not keep saved games: say so if the game saves. For a new version, the person sends the file again with the same name and the new number, and its download address stays the same.
 
 ## Products
 
