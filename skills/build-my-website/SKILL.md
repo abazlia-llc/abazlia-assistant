@@ -31,6 +31,7 @@ Everything happens in a draft. The public website changes only with `publish_sit
 4. **Fill it.** `get_page` gives the blocks and their ids, and `edit_page` changes several at once. Add pages with `set_page` and put them in the menu with `set_site_menu`.
    - Use the `live` block for products, services, events and the team. It stays up to date by itself.
    - Say one thing in each block. Put what visitors need first.
+   - For a curriculum, start from the design called resume. Each job, study, skill and language is saved with `save_content_draft` (kind resume) and shown with `publish_content`; the page takes them from there, the latest first. Ask for the dates and places, and never complete or improve a career with something the person did not say. Ask before showing a phone number or an address.
 5. **Colours and fonts.** `set_site_theme`. Take the colours from the logo, keep dark text on light backgrounds or the reverse, and use one strong colour only for buttons.
 6. **Preview.** `preview_site` returns a private link that works for one hour. Give it to the person and ask what they would change.
 7. **Check.** Read every page again with `get_page`, and use `check_quality` with the kind website.
